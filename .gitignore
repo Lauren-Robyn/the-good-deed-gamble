@@ -155,3 +155,15 @@ vite.config.ts.timestamp-*
 .nx/cache
 .nx/workspace-data
 .nx/migrate-runs
+
+# Solana & Rust build artifacts
+target/
+**/*.rs.bk
+.anchor/
+test-ledger/
+
+# Environment variables & local wallets
+.env
+.env.local
+*-keypair.json
+id.json
