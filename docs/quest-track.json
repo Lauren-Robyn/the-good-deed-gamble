@@ -1,0 +1,56 @@
+{
+  "trackId": "foundations-web-git-01",
+  "title": "Foundations of Modern Software & Version Control",
+  "description": "A 4-step practical upskilling track designed to take beginners from zero setup to shipping their first verified open-source contribution.",
+  "poolEconomics": {
+    "currency": "SOL",
+    "rewardPerQuestSol": 0.05,
+    "rewardPerQuestLamports": 50000000,
+    "totalTrackRewardSol": 0.20,
+    "dailyVerifierCapSol": 1.0,
+    "dailyVerifierCapLamports": 1000000000,
+    "reputationPointsPerQuest": 25
+  },
+  "quests": [
+    {
+      "questId": 0,
+      "bitMask": 1,
+      "title": "Developer Identity & GitHub Setup",
+      "category": "Tooling",
+      "estimatedMinutes": 20,
+      "behavioralGoal": "Establish a professional digital engineering identity.",
+      "taskInstructions": "Create a GitHub account, configure your profile bio, and initialize a public repository named 'hello-solana-journey'.",
+      "proofRequired": "Public GitHub Profile & Repository URL"
+    },
+    {
+      "questId": 1,
+      "bitMask": 2,
+      "title": "Version Control Fundamentals (Git Commit & Push)",
+      "category": "Workflow",
+      "estimatedMinutes": 30,
+      "behavioralGoal": "Build confidence using command-line version control.",
+      "taskInstructions": "Clone your repository locally, add a structured README.md outlining your learning goals, and push your first verified commit.",
+      "proofRequired": "Direct GitHub Commit Hash URL"
+    },
+    {
+      "questId": 2,
+      "bitMask": 4,
+      "title": "Build & Ship a Static Portfolio Card",
+      "category": "Frontend",
+      "estimatedMinutes": 45,
+      "behavioralGoal": "Prove ability to translate ideas into working code.",
+      "taskInstructions": "Create a clean HTML/CSS personal profile card with your skills and links, and push the code to your repository.",
+      "proofRequired": "GitHub Repo Link + Live Preview or Screenshot"
+    },
+    {
+      "questId": 3,
+      "bitMask": 8,
+      "title": "Peer Code Review & Pull Request",
+      "category": "Collaboration",
+      "estimatedMinutes": 35,
+      "behavioralGoal": "Practice collaborative software engineering workflows.",
+      "taskInstructions": "Create a new feature branch, improve documentation or styling, open a Pull Request, and merge it cleanly.",
+      "proofRequired": "Merged Pull Request URL"
+    }
+  ]
+}
