@@ -1,7 +1,7 @@
 use anchor_lang::prelude::*;
 use anchor_lang::system_program::{transfer, Transfer};
 
-declare_id!("11111111111111111111111111111111");
+declare_id!("GQxfhYRNGyPD54YT455UpyxNvK72Ro5w6zjDRaUUpy2Q");
 
 const SECONDS_PER_DAY: i64 = 86_400;
 const MAX_QUESTS: u8 = 16;
